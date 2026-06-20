@@ -6,7 +6,13 @@
 melon install [PKG_NAME] e.g: melon install sudo 
 
 ### args 
--u=[USER_NAME] for [USER_NAME]
+1. -u=[USER_NAME] installed for [USER_NAME] 
 
-## uninstall package
+e.g "_melon install -u=shx sudo_" sudo installed for shx
+
+2. --path  
+
+
+
+## 2. uninstall package
 melon uninstall 
